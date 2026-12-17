@@ -129,3 +129,7 @@
 .table-view .placeholder .label, .contact-count {
     -fx-text-fill: #5b6479;
 }
+
+.form-message {
+    -fx-text-fill: #8a3045;
+}
